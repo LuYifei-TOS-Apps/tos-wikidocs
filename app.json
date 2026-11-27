@@ -1,7 +1,7 @@
 {
   "id": "wikidocs",
-  "recipe": "wikidocs-v1",
-  "version": "2.0.6.1",
+  "recipe": "wikidocs-v2",
+  "version": "2.0.6.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-wikidocs#readme",
   "official": "https://github.com/Zavy86/WikiDocs",
@@ -13,14 +13,14 @@
       "auth": "Zavy86 and contributors",
       "descript": "Host a private wiki with Markdown documents stored as portable files on your NAS.",
       "important": "Open port 19158 on a trusted network and create the first administrator before sharing access.",
-      "release_note": "Initial TOS package for WikiDocs 2.0.6."
+      "release_note": "Initialize application data without root privileges."
     },
     "zh-cn": {
       "name": "WikiDocs",
       "auth": "Zavy86 及贡献者",
       "descript": "在 NAS 上托管私有 Wiki，使用可移植的 Markdown 文件保存文档。",
       "important": "请在可信网络使用 19158 端口，分享访问前先创建管理员。",
-      "release_note": "WikiDocs 2.0.6 的首个 TOS 安装包。"
+      "release_note": "以非 root 身份初始化应用数据。"
     }
   }
 }
